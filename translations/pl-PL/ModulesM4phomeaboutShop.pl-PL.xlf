@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="module" source-language="en-US" target-language="pl-PL" datatype="plaintext">
+    <body>
+      <trans-unit id="7139684e75268c34a3bf944b3ea62029">
+        <source>Play the film: %title%</source>
+        <target>Odtwórz film: %title%</target>
+      </trans-unit>
+      <trans-unit id="c3b2799afb3daaae077a75512102c569">
+        <source>Pause the film: %title%</source>
+        <target>Wstrzymaj film: %title%</target>
+      </trans-unit>
+      <trans-unit id="0efb5495e7e189627bfc51117cf3d8a1">
+        <source>Play the film</source>
+        <target>Odtwórz film</target>
+      </trans-unit>
+      <trans-unit id="49c8196a5c9cdee60c2be7374fa812cc">
+        <source>Pause the film</source>
+        <target>Wstrzymaj film</target>
+      </trans-unit>
+      <trans-unit id="43340e6cc4e88197d57f8d6d5ea50a46">
+        <source>Read more</source>
+        <target>Czytaj więcej</target>
+      </trans-unit>
+      <trans-unit id="c74ea6dbff701bfa23819583c52ebd97">
+        <source>Show less</source>
+        <target>Zwiń</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

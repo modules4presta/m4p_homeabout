@@ -1,0 +1,151 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="module" source-language="en-US" target-language="pl-PL" datatype="plaintext">
+    <body>
+      <trans-unit id="edafd69ea12270134c612b7e7b3cdfd4">
+        <source>Home company section</source>
+        <target>Sekcja o firmie na stronie głównej</target>
+      </trans-unit>
+      <trans-unit id="f8a5a84a297ba18c8c2eaf83c5851e2f">
+        <source>A home page section about the company: a heading, a full-width film with key numbers and text blocks that unfold.</source>
+        <target>Sekcja o firmie na stronie głównej: nagłówek, film na całą szerokość z liczbami i bloki tekstu rozwijane przyciskiem.</target>
+      </trans-unit>
+      <trans-unit id="3c85bc0427a890646bc70fb86dcf6043">
+        <source>The film was not saved. Choose an MP4 or WebM file up to %size% MB.</source>
+        <target>Film nie został zapisany. Wybierz plik MP4 lub WebM do %size% MB.</target>
+      </trans-unit>
+      <trans-unit id="7b4b7758cbdf7c72fb0581a64dac31b0">
+        <source>The photo was not saved. Choose a JPG, PNG or WEBP file up to 8 MB.</source>
+        <target>Zdjęcie nie zostało zapisane. Wybierz plik JPG, PNG lub WEBP do 8 MB.</target>
+      </trans-unit>
+      <trans-unit id="9a7e58ee13cb727cb7c4acc68f4cafe5">
+        <source>Settings saved.</source>
+        <target>Ustawienia zapisane.</target>
+      </trans-unit>
+      <trans-unit id="c9cc8cce247e49bae79f15173ce97354">
+        <source>Save</source>
+        <target>Zapisz</target>
+      </trans-unit>
+      <trans-unit id="c7d498018a488bf9078eeab17513f46f">
+        <source>Film name</source>
+        <target>Nazwa filmu</target>
+      </trans-unit>
+      <trans-unit id="15b14a93f44d7e5c073f41317bc2fa25">
+        <source>Read out by screen readers on the play button, e.g. "A day in the warehouse".</source>
+        <target>Czytnik ekranu odczyta ją na przycisku odtwarzania, np. „Jeden dzień w magazynie”.</target>
+      </trans-unit>
+      <trans-unit id="46fa9114104ca23f04aa5e152be8b509">
+        <source>Heading on the film</source>
+        <target>Nagłówek na filmie</target>
+      </trans-unit>
+      <trans-unit id="bae9023301664a3ea829a63c67d6f882">
+        <source>Film</source>
+        <target>Film</target>
+      </trans-unit>
+      <trans-unit id="34346939e4bb2d413785187d223d0203">
+        <source>MP4 or WebM up to %size% MB, landscape 16:9, without sound. It plays in a loop while the section is in view. The first frame becomes the photo shown until the film loads.</source>
+        <target>MP4 lub WebM do %size% MB, poziomo 16:9, bez dźwięku. Odtwarza się w pętli, gdy sekcja jest widoczna. Pierwsza klatka staje się zdjęciem widocznym, zanim film się wczyta.</target>
+      </trans-unit>
+      <trans-unit id="d8b3f983e1537ce35abb1afe5126d08e">
+        <source>Current film: %file%.</source>
+        <target>Obecny film: %file%.</target>
+      </trans-unit>
+      <trans-unit id="0c6980d8d8d469e56120ee4e5ff1d7dc">
+        <source>Remove the film</source>
+        <target>Usuń film</target>
+      </trans-unit>
+      <trans-unit id="914e423ff7fd972dbb33e75bfdd1945d">
+        <source>The section keeps the photo.</source>
+        <target>Sekcja zachowa zdjęcie.</target>
+      </trans-unit>
+      <trans-unit id="c03d53b70feba4ea842510abecd6c45e">
+        <source>Photo</source>
+        <target>Zdjęcie</target>
+      </trans-unit>
+      <trans-unit id="55e08f3ea2d4cbd94417600a66123f37">
+        <source>JPG, PNG or WEBP up to 8 MB, landscape 16:9 or wider; without a film it takes the film's place. With a film, a photo chosen here replaces the first frame.</source>
+        <target>JPG, PNG lub WEBP do 8 MB, poziomo 16:9 lub szerzej; bez filmu zajmuje jego miejsce. Przy filmie zdjęcie wybrane tutaj zastępuje pierwszą klatkę.</target>
+      </trans-unit>
+      <trans-unit id="ed4b75617b968748c41e2732642eb5a1">
+        <source>Number %number%</source>
+        <target>Liczba %number%</target>
+      </trans-unit>
+      <trans-unit id="b181c338690dae84144fed5d9f4e83bd">
+        <source>Short, e.g. "2 400" or "14:00". Empty: the number is left out.</source>
+        <target>Krótko, np. „2 400” albo „14:00”. Puste: liczba się nie pokaże.</target>
+      </trans-unit>
+      <trans-unit id="35bce65a4f878f15cf752448f7910fbd">
+        <source>Label of number %number%</source>
+        <target>Opis liczby %number%</target>
+      </trans-unit>
+      <trans-unit id="2a31996388808a2f39b4b001b417b4b1">
+        <source>e.g. "products in the regular range".</source>
+        <target>np. „produktów w stałej ofercie”.</target>
+      </trans-unit>
+      <trans-unit id="7ef94635a9280dbe7a633654e273a3ae">
+        <source>Block %number% title</source>
+        <target>Tytuł bloku %number%</target>
+      </trans-unit>
+      <trans-unit id="fd9e6cb2689cbbe8a132a6ffeaca3297">
+        <source>Empty: the block is left out.</source>
+        <target>Puste: blok się nie pokaże.</target>
+      </trans-unit>
+      <trans-unit id="aca9824e089a808a8ef8a6d8fe51b7ad">
+        <source>Block %number% text</source>
+        <target>Treść bloku %number%</target>
+      </trans-unit>
+      <trans-unit id="0101316665d4f82adaa26d86fbbb2d6e">
+        <source>Heading</source>
+        <target>Nagłówek</target>
+      </trans-unit>
+      <trans-unit id="b78a3223503896721cca1303f776159b">
+        <source>Title</source>
+        <target>Tytuł</target>
+      </trans-unit>
+      <trans-unit id="ff4d5776df536a903a7afbe5c326fae4">
+        <source>Empty: the section is not shown.</source>
+        <target>Puste: sekcja się nie pokaże.</target>
+      </trans-unit>
+      <trans-unit id="94f68e5548d5142235f1f0f5415b97c8">
+        <source>Text under the title</source>
+        <target>Tekst pod tytułem</target>
+      </trans-unit>
+      <trans-unit id="7b954bbae526ea666e58250b671d3b4a">
+        <source>Numbers on the film</source>
+        <target>Liczby na filmie</target>
+      </trans-unit>
+      <trans-unit id="70435cbb4c226ff896e9ea82899ecd6e">
+        <source>On phones the numbers show under the film, two per row.</source>
+        <target>Na telefonie liczby są pod filmem, po dwie w rzędzie.</target>
+      </trans-unit>
+      <trans-unit id="4c5fe03cb8b9a8be1552859db077fe88">
+        <source>Text blocks</source>
+        <target>Bloki tekstu</target>
+      </trans-unit>
+      <trans-unit id="604390bbc666c102826c6c9ab01e5e3e">
+        <source>Blocks in two columns; when they are long, the end hides under "Read more".</source>
+        <target>Bloki w dwóch kolumnach; gdy są długie, koniec chowa się pod „Czytaj więcej”.</target>
+      </trans-unit>
+      <trans-unit id="000449321872b6fc7fee704908e3a936">
+        <source>The phone film was not saved. Choose an MP4 or WebM file up to %size% MB.</source>
+        <target>Film na telefon nie został zapisany. Wybierz plik MP4 lub WebM do %size% MB.</target>
+      </trans-unit>
+      <trans-unit id="069087459737f971e49adb943f464acb">
+        <source>Film on phones</source>
+        <target>Film na telefon</target>
+      </trans-unit>
+      <trans-unit id="e22d6b1c26b4bb7d1f4cde42c2d9ee07">
+        <source>Optional. MP4 or WebM up to %size% MB, a lighter version of the film above, e.g. 1280×720. Phones play it instead of the film above; without it they play the film above. Without the film above, computers show the photo.</source>
+        <target>Opcjonalnie. MP4 lub WebM do %size% MB, lżejsza wersja filmu powyżej, np. 1280×720. Telefony odtwarzają go zamiast filmu powyżej; bez niego odtwarzają film powyżej. Bez filmu powyżej komputery pokazują zdjęcie.</target>
+      </trans-unit>
+      <trans-unit id="0afe990193e612a4cb255d1fdd10bd0e">
+        <source>Remove the phone film</source>
+        <target>Usuń film na telefon</target>
+      </trans-unit>
+      <trans-unit id="6a37db56108ad27212463a9ac6a5c895">
+        <source>Phones play the film above.</source>
+        <target>Telefony odtworzą film powyżej.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
