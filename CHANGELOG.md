@@ -4,6 +4,13 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [semantic versioning](https://semver.org/).
 
+## [1.3.0] - 2026-12-10
+
+### Added
+
+- A fresh install fills in the section about the store: heading, photo, three key numbers and four text blocks, in
+  Polish and English; a shop that already has a title keeps its texts.
+
 ## [1.2.0] - 2026-11-27
 
 ### Added
