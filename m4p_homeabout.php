@@ -15,6 +15,7 @@ if (!defined('_PS_VERSION_')) {
 }
 
 require_once __DIR__ . '/classes/M4pHomeaboutMedia.php';
+require_once __DIR__ . '/classes/M4pHomeaboutSeed.php';
 
 class M4p_Homeabout extends Module
 {
@@ -28,7 +29,7 @@ class M4p_Homeabout extends Module
     {
         $this->name = 'm4p_homeabout';
         $this->tab = 'front_office_features';
-        $this->version = '1.2.0';
+        $this->version = '1.3.0';
         $this->author = 'Modules4Presta';
         $this->need_instance = 0;
         $this->bootstrap = true;
@@ -48,7 +49,8 @@ class M4p_Homeabout extends Module
     public function install(): bool
     {
         return parent::install()
-            && $this->registerHook(['displayHome', 'actionFrontControllerSetMedia', 'displayBackOfficeHeader']);
+            && $this->registerHook(['displayHome', 'actionFrontControllerSetMedia', 'displayBackOfficeHeader'])
+            && M4pHomeaboutSeed::run(self::CONFIG_POSTER);
     }
 
     public function uninstall(): bool
