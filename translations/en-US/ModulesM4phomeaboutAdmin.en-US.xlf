@@ -22,10 +22,6 @@
         <source>Settings saved.</source>
         <target>Settings saved.</target>
       </trans-unit>
-      <trans-unit id="c9cc8cce247e49bae79f15173ce97354">
-        <source>Save</source>
-        <target>Save</target>
-      </trans-unit>
       <trans-unit id="c7d498018a488bf9078eeab17513f46f">
         <source>Film name</source>
         <target>Film name</target>
@@ -46,10 +42,6 @@
         <source>MP4 or WebM up to %size% MB, landscape 16:9, without sound. It plays in a loop while the section is in view. The first frame becomes the photo shown until the film loads.</source>
         <target>MP4 or WebM up to %size% MB, landscape 16:9, without sound. It plays in a loop while the section is in view. The first frame becomes the photo shown until the film loads.</target>
       </trans-unit>
-      <trans-unit id="d8b3f983e1537ce35abb1afe5126d08e">
-        <source>Current film: %file%.</source>
-        <target>Current film: %file%.</target>
-      </trans-unit>
       <trans-unit id="0c6980d8d8d469e56120ee4e5ff1d7dc">
         <source>Remove the film</source>
         <target>Remove the film</target>
@@ -62,37 +54,13 @@
         <source>Photo</source>
         <target>Photo</target>
       </trans-unit>
-      <trans-unit id="55e08f3ea2d4cbd94417600a66123f37">
-        <source>JPG, PNG or WEBP up to 8 MB, landscape 16:9 or wider; without a film it takes the film's place. With a film, a photo chosen here replaces the first frame.</source>
-        <target>JPG, PNG or WEBP up to 8 MB, landscape 16:9 or wider; without a film it takes the film's place. With a film, a photo chosen here replaces the first frame.</target>
-      </trans-unit>
       <trans-unit id="ed4b75617b968748c41e2732642eb5a1">
         <source>Number %number%</source>
         <target>Number %number%</target>
       </trans-unit>
-      <trans-unit id="b181c338690dae84144fed5d9f4e83bd">
-        <source>Short, e.g. "2 400" or "14:00". Empty: the number is left out.</source>
-        <target>Short, e.g. "2 400" or "14:00". Empty: the number is left out.</target>
-      </trans-unit>
-      <trans-unit id="35bce65a4f878f15cf752448f7910fbd">
-        <source>Label of number %number%</source>
-        <target>Label of number %number%</target>
-      </trans-unit>
       <trans-unit id="2a31996388808a2f39b4b001b417b4b1">
         <source>e.g. "products in the regular range".</source>
         <target>e.g. "products in the regular range".</target>
-      </trans-unit>
-      <trans-unit id="7ef94635a9280dbe7a633654e273a3ae">
-        <source>Block %number% title</source>
-        <target>Block %number% title</target>
-      </trans-unit>
-      <trans-unit id="fd9e6cb2689cbbe8a132a6ffeaca3297">
-        <source>Empty: the block is left out.</source>
-        <target>Empty: the block is left out.</target>
-      </trans-unit>
-      <trans-unit id="aca9824e089a808a8ef8a6d8fe51b7ad">
-        <source>Block %number% text</source>
-        <target>Block %number% text</target>
       </trans-unit>
       <trans-unit id="0101316665d4f82adaa26d86fbbb2d6e">
         <source>Heading</source>
@@ -134,10 +102,6 @@
         <source>Film on phones</source>
         <target>Film on phones</target>
       </trans-unit>
-      <trans-unit id="e22d6b1c26b4bb7d1f4cde42c2d9ee07">
-        <source>Optional. MP4 or WebM up to %size% MB, a lighter version of the film above, e.g. 1280×720. Phones play it instead of the film above; without it they play the film above. Without the film above, computers show the photo.</source>
-        <target>Optional. MP4 or WebM up to %size% MB, a lighter version of the film above, e.g. 1280×720. Phones play it instead of the film above; without it they play the film above. Without the film above, computers show the photo.</target>
-      </trans-unit>
       <trans-unit id="0afe990193e612a4cb255d1fdd10bd0e">
         <source>Remove the phone film</source>
         <target>Remove the phone film</target>
@@ -145,6 +109,270 @@
       <trans-unit id="6a37db56108ad27212463a9ac6a5c895">
         <source>Phones play the film above.</source>
         <target>Phones play the film above.</target>
+      </trans-unit>
+      <trans-unit id="d9ccd0a2c709b124d5f091a13972007f">
+        <source>Add a block</source>
+        <target>Add a block</target>
+      </trans-unit>
+      <trans-unit id="30e565417fd375790d91407c2aadb8ac">
+        <source>Add a number</source>
+        <target>Add a number</target>
+      </trans-unit>
+      <trans-unit id="46b74fa1db0a14e030647fac33516311">
+        <source>Block %number%</source>
+        <target>Block %number%</target>
+      </trans-unit>
+      <trans-unit id="d80bf3d3ef97c826c0a174a4cbbdafb6">
+        <source>Blocks: %count% of %total%</source>
+        <target>Blocks: %count% of %total%</target>
+      </trans-unit>
+      <trans-unit id="f4ec5f57bd4d31b803312d873be40da9">
+        <source>Change</source>
+        <target>Change</target>
+      </trans-unit>
+      <trans-unit id="820dbd2b8f606aff866c0bbfb6b737c1">
+        <source>Changed</source>
+        <target>Changed</target>
+      </trans-unit>
+      <trans-unit id="2e44a5afa5ff6afd4479bc765f034763">
+        <source>Changed fields: %count%</source>
+        <target>Changed fields: %count%</target>
+      </trans-unit>
+      <trans-unit id="c112bb3542e98308d12d5ecb10a67abc">
+        <source>Changes</source>
+        <target>Changes</target>
+      </trans-unit>
+      <trans-unit id="92fbf0e5d97b8afd7e73126b52bdc4bb">
+        <source>Choose a file</source>
+        <target>Choose a file</target>
+      </trans-unit>
+      <trans-unit id="ec58bda32b801744b7e7b7b86a5122c1">
+        <source>Current photo</source>
+        <target>Current photo</target>
+      </trans-unit>
+      <trans-unit id="b9f5c797ebbf55adccdd8539a65a0241">
+        <source>Disabled</source>
+        <target>Disabled</target>
+      </trans-unit>
+      <trans-unit id="98313f623bb6f464b9a154eca0b99bf3">
+        <source>Discard changes</source>
+        <target>Discard changes</target>
+      </trans-unit>
+      <trans-unit id="5b6cf869265c13af8566f192b4ab3d2a">
+        <source>Documentation</source>
+        <target>Documentation</target>
+      </trans-unit>
+      <trans-unit id="ce2c8aed9c2fa0cfbed56cbda4d8bf07">
+        <source>Empty</source>
+        <target>Empty</target>
+      </trans-unit>
+      <trans-unit id="aaa64ffb7fd7fac45a954fbe05f82a97">
+        <source>Empty languages: %count%</source>
+        <target>Empty languages: %count%</target>
+      </trans-unit>
+      <trans-unit id="bb8f6f5d8459f162af785d7f4be6d018">
+        <source>Empty: no heading on the film.</source>
+        <target>Empty: no heading on the film.</target>
+      </trans-unit>
+      <trans-unit id="00d23a76e43b46dae9ec7aa9dcbebb32">
+        <source>Enabled</source>
+        <target>Enabled</target>
+      </trans-unit>
+      <trans-unit id="b5575ccbb46aebc720b22100e45be3f1">
+        <source>Field language</source>
+        <target>Field language</target>
+      </trans-unit>
+      <trans-unit id="09c3b588ac6c9169a19d438d288f0d95">
+        <source>Fill in the title</source>
+        <target>Fill in the title</target>
+      </trans-unit>
+      <trans-unit id="c18403eaa3188813f628bb7c917f03e8">
+        <source>Filled in</source>
+        <target>Filled in</target>
+      </trans-unit>
+      <trans-unit id="54a95ba9c983a991384cbf4023ac5595">
+        <source>Film and numbers</source>
+        <target>Film and numbers</target>
+      </trans-unit>
+      <trans-unit id="5999b8900bb8b90cfa1af137d355ff14">
+        <source>Fine</source>
+        <target>Fine</target>
+      </trans-unit>
+      <trans-unit id="58600e0211a9cc878bd914aa11447d01">
+        <source>Heading and texts</source>
+        <target>Heading and texts</target>
+      </trans-unit>
+      <trans-unit id="6a26f548831e6a8c26bfbbd9f6ec61e0">
+        <source>Help</source>
+        <target>Help</target>
+      </trans-unit>
+      <trans-unit id="7b19b37e7fc3dfe3c3e1ad5b84c7f565">
+        <source>Home page</source>
+        <target>Home page</target>
+      </trans-unit>
+      <trans-unit id="a82be0f551b8708bc08eb33cd9ded0cf">
+        <source>Information</source>
+        <target>Information</target>
+      </trans-unit>
+      <trans-unit id="06cf8e4c337da8d58f5e180ebc78f7cc">
+        <source>JPG, PNG or WEBP up to 8 MB, landscape 16:9 or wider. Without a film it takes the film's place; with a film it replaces the first frame.</source>
+        <target>JPG, PNG or WEBP up to 8 MB, landscape 16:9 or wider. Without a film it takes the film's place; with a film it replaces the first frame.</target>
+      </trans-unit>
+      <trans-unit id="b021df6aac4654c454f46c77646e745f">
+        <source>Label</source>
+        <target>Label</target>
+      </trans-unit>
+      <trans-unit id="47ce62915ed55c7b8da0539e747b84a7">
+        <source>Module state</source>
+        <target>Module state</target>
+      </trans-unit>
+      <trans-unit id="dd9f0c7e1bb3b749bd423e3544b4a8e3">
+        <source>Move down</source>
+        <target>Move down</target>
+      </trans-unit>
+      <trans-unit id="f77af7695f71323808f9b6e2795cde86">
+        <source>Move up</source>
+        <target>Move up</target>
+      </trans-unit>
+      <trans-unit id="bafd7322c6e97d25b6299b5d6fe8920b">
+        <source>No</source>
+        <target>No</target>
+      </trans-unit>
+      <trans-unit id="edae2ff5f6d4e8eecf0c8a1955d95bc3">
+        <source>No film. The section shows the photo.</source>
+        <target>No film. The section shows the photo.</target>
+      </trans-unit>
+      <trans-unit id="fb7e3bf86d76ff19f2dcd545e8ccc787">
+        <source>No number – it is left out</source>
+        <target>No number – it is left out</target>
+      </trans-unit>
+      <trans-unit id="d04e542eeadbcd6c8729d717504bd60f">
+        <source>No numbers. The film shows the heading only.</source>
+        <target>No numbers. The film shows the heading only.</target>
+      </trans-unit>
+      <trans-unit id="42291a9795d27e7d4d54e187d89e0de6">
+        <source>No phone film. Phones play the film above.</source>
+        <target>No phone film. Phones play the film above.</target>
+      </trans-unit>
+      <trans-unit id="b9c96f162cd72ff53e02a55b247dcef3">
+        <source>No photo.</source>
+        <target>No photo.</target>
+      </trans-unit>
+      <trans-unit id="528dd9515761cdedc9509c7b8c96a53a">
+        <source>No text blocks. The section ends with the film.</source>
+        <target>No text blocks. The section ends with the film.</target>
+      </trans-unit>
+      <trans-unit id="9211cb2083d9aad68f683b029e970a1f">
+        <source>No title – the block is left out</source>
+        <target>No title – the block is left out</target>
+      </trans-unit>
+      <trans-unit id="6adf97f83acf6453d4a6a4b1070f3754">
+        <source>None</source>
+        <target>None</target>
+      </trans-unit>
+      <trans-unit id="b2ee912b91d69b435159c7c3f6df7f5f">
+        <source>Number</source>
+        <target>Number</target>
+      </trans-unit>
+      <trans-unit id="a41c50607bad9487ccea5b2e78d0b8b0">
+        <source>Numbers on the film: %amount%</source>
+        <target state="final">Numbers on the film: %amount%</target>
+      </trans-unit>
+      <trans-unit id="f2f976fede93d14818372a521ba80427">
+        <source>Numbers: %count% of %total%</source>
+        <target>Numbers: %count% of %total%</target>
+      </trans-unit>
+      <trans-unit id="76c20418f6e056e3cfdaba8d7fc3d902">
+        <source>Optional. MP4 or WebM up to %size% MB, a lighter version of the film above, e.g. 1280×720.</source>
+        <target>Optional. MP4 or WebM up to %size% MB, a lighter version of the film above, e.g. 1280×720.</target>
+      </trans-unit>
+      <trans-unit id="b2e52d42b6696771960c18bf90eb9298">
+        <source>Photo only</source>
+        <target>Photo only</target>
+      </trans-unit>
+      <trans-unit id="42d65870ebc969044e2e985bd909e69c">
+        <source>Remove the block</source>
+        <target>Remove the block</target>
+      </trans-unit>
+      <trans-unit id="417d3dc2f70b69afc563ef2d48b3c43d">
+        <source>Remove the number</source>
+        <target>Remove the number</target>
+      </trans-unit>
+      <trans-unit id="daa6b483e9f6ca081ec7e0b4a352f9e9">
+        <source>Save changes</source>
+        <target>Save changes</target>
+      </trans-unit>
+      <trans-unit id="eedf6b8bfc83284c3294ec4b38188e8a">
+        <source>Saving…</source>
+        <target>Saving…</target>
+      </trans-unit>
+      <trans-unit id="7fb6efa2424344c83e2f9547666b1168">
+        <source>Section hidden</source>
+        <target>Section hidden</target>
+      </trans-unit>
+      <trans-unit id="4ca85b15ad8b5dd6f21e10f2be351a7c">
+        <source>Section shown</source>
+        <target>Section shown</target>
+      </trans-unit>
+      <trans-unit id="4c41e0bd957698b58100a5c687d757d9">
+        <source>Select all</source>
+        <target>Select all</target>
+      </trans-unit>
+      <trans-unit id="42ffc0d055dd635b2658500500851838">
+        <source>Selected %checked% of %total%</source>
+        <target>Selected %checked% of %total%</target>
+      </trans-unit>
+      <trans-unit id="f4f70727dc34561dfde1a3c529b6205c">
+        <source>Settings</source>
+        <target>Settings</target>
+      </trans-unit>
+      <trans-unit id="f258d14ab2976f8dbf306be8c4d41594">
+        <source>Short, e.g. "2 400" or "14:00".</source>
+        <target>Short, e.g. "2 400" or "14:00".</target>
+      </trans-unit>
+      <trans-unit id="9dffbf69ffba8bc38bc4e01abf4b1675">
+        <source>Text</source>
+        <target>Text</target>
+      </trans-unit>
+      <trans-unit id="8a8934df69865beb7767fdab76ee9fcd">
+        <source>The other settings were saved.</source>
+        <target>The other settings were saved.</target>
+      </trans-unit>
+      <trans-unit id="67c91fe1d7936fe255c75c2c688a4af5">
+        <source>The section is not shown</source>
+        <target>The section is not shown</target>
+      </trans-unit>
+      <trans-unit id="092671d6fbcfa9171424fcc805c6ac4a">
+        <source>Up to date</source>
+        <target>Up to date</target>
+      </trans-unit>
+      <trans-unit id="0d86333ae2b21542e7f43adba70744af">
+        <source>Updates: not checked</source>
+        <target>Updates: not checked</target>
+      </trans-unit>
+      <trans-unit id="93cba07454f06a4a960172bbd6e2a435">
+        <source>Yes</source>
+        <target>Yes</target>
+      </trans-unit>
+      <trans-unit id="777bdadca50fe348cc4a5d66c9164433">
+        <source>saved with the settings</source>
+        <target>saved with the settings</target>
+      </trans-unit>
+      <trans-unit id="83cb5b4f508d836f2b84b9e856a4f487">
+        <source>Version %version% available</source>
+        <target>Version %version% available</target>
+      </trans-unit>
+      <trans-unit id="fdba4746e8ed1ba8694393b0be6848c3">
+        <source>of %total%</source>
+        <target>of %total%</target>
+      </trans-unit>
+      <trans-unit id="9f23369f2a6cb56bbcdf1bb72398f44a">
+        <source>A heading, a film with key numbers and text blocks about the company.</source>
+        <target>A heading, a film with key numbers and text blocks about the company.</target>
+      </trans-unit>
+      <trans-unit id="fe8d588f340d7507265417633ccff16e">
+        <source>Uploaded</source>
+        <target>Uploaded</target>
       </trans-unit>
     </body>
   </file>

@@ -4,6 +4,21 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [semantic versioning](https://semver.org/).
 
+## [1.4.0] - 2026-12-15
+
+### Added
+
+- New settings page: module header with state tiles (section, film, text blocks), Heading and texts and Film and
+  numbers tabs, file fields with a preview of the current film frame and photo, and a save bar that counts changed
+  fields.
+- The numbers on the film (up to four) and the text blocks (up to eight) are lists: an item is added, moved and
+  removed, and folds open on its own. The numbers share the width of the film by their count.
+
+### Changed
+
+- `upgrade/upgrade-1.4.0.php` moves the filled numbers and blocks up to the first places in their order and stores how
+  many there are; empty slots are removed.
+
 ## [1.3.0] - 2026-12-10
 
 ### Added

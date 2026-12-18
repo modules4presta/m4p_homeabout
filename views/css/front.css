@@ -20,6 +20,9 @@
 .m4p-about__heading { max-width: 36rem; margin: 0; color: inherit; }
 
 .m4p-about__numbers { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0; padding: 0; list-style: none; }
+.m4p-about__numbers--cols-1 { grid-template-columns: minmax(0, 1fr); }
+.m4p-about__numbers--cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.m4p-about__numbers--cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .m4p-about__numbers li { display: grid; gap: 4px; align-content: start; padding: 0 16px; border-left: 1px solid rgb(255 255 255 / .35); }
 .m4p-about__numbers li:first-child { padding-left: 0; border-left: 0; }
 .m4p-about__numbers strong { font-size: clamp(26px, 2.6vw, 36px); line-height: 1.1; font-variant-numeric: tabular-nums; }

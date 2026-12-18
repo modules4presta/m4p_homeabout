@@ -82,6 +82,10 @@ class M4pHomeaboutSeed
             }
         }
 
+        if (!Configuration::updateValue('M4P_HA_NUMBERS', 3) || !Configuration::updateValue('M4P_HA_PARTS', 4)) {
+            return false;
+        }
+
         $poster = M4pHomeaboutMedia::storeImage(__DIR__ . '/../views/img/seed/about.jpg');
 
         return $poster === '' || Configuration::updateValue($posterKey, $poster);

@@ -17,7 +17,7 @@ before the visitor opens the catalogue.
 
 - **Who you are at a glance** – a heading, a lead and a film of the company
 - **Numbers that matter** – up to four key figures on the film
-- **Answers without clutter** – up to six text blocks that fold under "Read more" when they are long
+- **Answers without clutter** – up to eight text blocks that fold under "Read more" when they are long
 
 ## What the module does
 
@@ -32,7 +32,7 @@ colours and fonts come from the theme.
 - **Film for phones** – an optional lighter film that phones (up to 719 px wide) play instead of the main one; without it every device plays the main film
 - **Light on the page** – the photo loads lazily and the film starts loading 300 px before the section scrolls into view; it plays while at least 40% of it is in view
 - **Images in the shop's formats** – photos are stored in two widths and in every format set in `PS_IMAGE_FORMAT`, under `img/m4p_homeabout/`; file types are checked by content
-- **Text blocks** – up to six blocks in two columns; long blocks fold under "Read more" with a height animation (instant with reduced motion) and stay in the page for search engines and screen readers
+- **Text blocks** – up to eight blocks in two columns; long blocks fold under "Read more" with a height animation (instant with reduced motion) and stay in the page for search engines and screen readers
 - **Accessible** – a labelled pause button (WCAG 2.2.2)
 
 ### Reduced motion, hidden tabs, uninstalling
@@ -64,12 +64,16 @@ rejected. Keep the film short and compressed.
 
 ## Configuration options
 
+The page opens with the module state: whether the section shows, whether a film is uploaded with the number of
+numbers on it, and how many text blocks have a title. **Heading and texts** holds the title, the text under it and the
+text blocks; **Film and numbers** the film, the photo and the numbers. Each list folds its items open one at a time.
+
 | Section | Fields |
 |---|---|
 | **Heading** | Title (empty hides the section), text under the title. |
 | **Film** | Film name (read out on the play button), heading on the film, film (MP4 or WebM, 16:9, without sound), film on phones (optional, lighter), photo (JPG, PNG or WEBP). |
-| **Numbers on the film** | Up to four numbers with labels; an empty number is left out. |
-| **Text blocks** | Up to six blocks with a title and a text; an empty title leaves the block out. |
+| **Numbers on the film** | A list of up to four numbers with labels, added, moved and removed in the Film and numbers tab; the numbers share the width of the film. An empty number is left out. |
+| **Text blocks** | A list of up to eight blocks with a title and a text, added, moved and removed in the Heading and texts tab; an empty title leaves the block out. |
 
 ## Frequently asked questions
 

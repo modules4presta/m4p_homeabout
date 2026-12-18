@@ -49,14 +49,13 @@
   }
 
   function showPreview(field, blob) {
-    var preview = field.parentNode.querySelector('.m4p-homeabout-admin__frame');
-    if (!preview) {
-      preview = document.createElement('img');
-      preview.className = 'm4p-homeabout-admin__preview m4p-homeabout-admin__frame';
-      preview.alt = '';
-      field.parentNode.appendChild(preview);
-    }
+    var thumb = field.closest('.m4p-upload') && field.closest('.m4p-upload').querySelector('.m4p-upload__thumb');
+    if (!thumb) { return; }
+    var preview = document.createElement('img');
+    preview.alt = '';
     preview.src = URL.createObjectURL(blob);
+    thumb.innerHTML = '';
+    thumb.appendChild(preview);
   }
 
   document.addEventListener('change', function (event) {

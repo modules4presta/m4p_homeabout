@@ -5,4 +5,4 @@
  * @copyright 2026 Nice Code sp. z o.o. (Modules4Presta)
  * @license   https://opensource.org/licenses/MIT MIT License
  */
-.m4p-homeabout-admin__preview { display: block; max-width: 320px; margin-top: 8px; border-radius: 3px; }
+.m4p-admin .m4p-ha-media__thumb img { object-fit: cover; }
