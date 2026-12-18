@@ -36,7 +36,7 @@
         <div class="m4p-about__over">
           <div class="m4p-about__over-inner">
             {if $m4pAbout.heading}<h3 class="m4p-about__heading">{$m4pAbout.heading|escape:'html':'UTF-8'}</h3>{/if}
-            {if $m4pAbout.numbers}<ul class="m4p-about__numbers m4p-about__numbers--on">{$smarty.capture.m4pAboutNumbers nofilter}</ul>{/if}
+            {if $m4pAbout.numbers}<ul class="m4p-about__numbers m4p-about__numbers--on m4p-about__numbers--cols-{$m4pAbout.numbers|count|intval}">{$smarty.capture.m4pAboutNumbers nofilter}</ul>{/if}
           </div>
         </div>
       {/if}
@@ -58,7 +58,7 @@
   {/if}
 
   {if $m4pAbout.numbers}
-    <ul class="m4p-about__numbers m4p-about__numbers--below{if !$m4pAbout.image && !$m4pAbout.has_video} is-only{/if}">{$smarty.capture.m4pAboutNumbers nofilter}</ul>
+    <ul class="m4p-about__numbers m4p-about__numbers--below m4p-about__numbers--cols-{$m4pAbout.numbers|count|intval}{if !$m4pAbout.image && !$m4pAbout.has_video} is-only{/if}">{$smarty.capture.m4pAboutNumbers nofilter}</ul>
   {/if}
 
   {if $m4pAbout.parts}
