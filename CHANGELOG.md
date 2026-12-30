@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [semantic versioning](https://semver.org/).
 
+## [1.4.1] - 2026-12-30
+
+### Security
+
+- Texts of the blocks are printed as plain text with line breaks.
+
 ## [1.4.0] - 2026-12-15
 
 ### Added
