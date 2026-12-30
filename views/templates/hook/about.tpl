@@ -67,7 +67,7 @@
         {foreach from=$m4pAbout.parts item=part}
           <div class="m4p-about__part">
             <h3>{$part.title|escape:'html':'UTF-8'}</h3>
-            {if $part.text}<p>{$part.text|escape:'html':'UTF-8'|nl2br nofilter}</p>{/if}
+            {if $part.text}<p>{$part.text|htmlspecialchars|nl2br nofilter}</p>{/if}
           </div>
         {/foreach}
       </div>
